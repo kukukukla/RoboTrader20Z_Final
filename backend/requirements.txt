@@ -1,0 +1,17 @@
+Flask
+Flask-SocketIO
+Flask-JWT-Extended
+Flask-CORS
+SQLAlchemy
+psycopg2-binary
+redis
+structlog
+environs
+cryptography
+python-dotenv
+marshmallow
+marshmallow-dataclass
+pyotp
+qrcode
+gunicorn
+eventlet
